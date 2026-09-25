@@ -1,3 +1,6 @@
+---
+Core prio 1.1: "[[AGENTS-MASTER]]"
+---
 # 🧠 OSAIX AgentOS
 
 **Local-First. Privacy-Native. Revenue-Focused.**
