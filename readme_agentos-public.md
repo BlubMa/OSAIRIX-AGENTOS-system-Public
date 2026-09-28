@@ -1,5 +1,14 @@
 ---
 Core prio 1.1: "[[AGENTS-MASTER]]"
+Core prio 2: "[[AgentOS/RUNBOOK|RUNBOOK]]"
+Core prio 1.2: "[[AGENT_OS_MAP]]"
+Core Prio 8: "[[doc_MOC-AI-Handoff-Architecture-2026]]"
+Core prio 3: "[[process_pipeline_registry]]"
+Core prio 4: "[[AgentOS/01_core/doc_MOC-Obsidian-SysA-2026|doc_MOC-Obsidian-SysA-2026]]"
+Core prio 5: "[[doc_kunden-nutzer-profil]]"
+Core prio 6: "[[doc_AI-Property-Standard-Proposal-2026]]"
+Core prio 7: "[[doc_Core-File-Priority-Mapping-2026]]"
+Core Prio 1.3: "[[AGENTS-LANDING]]"
 ---
 # 🧠 OSAIX AgentOS
 
