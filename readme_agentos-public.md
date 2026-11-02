@@ -95,6 +95,7 @@ graph TD
 ### 🤖 Specialized Agent Ecosystem
 - **Orchestrator (OSAIX):** Master dispatcher — reads intent, assigns agents, enforces policy
 - **Librarian:** Async indexing with semantic relevance scoring. Zero manual file management.
+- **Autonomous Folder & Download Cleaner (`*dl-triage`):** Two-tier automated inbox triage engine. Combines Apple Vision OCR, SHA256-deduplication, spotlight-friendly human naming, and nightly cron sweeps (02:00 AM) to autonomously organize and route messy download inboxes into verified PARA taxonomy with zero cognitive load.
 - **DB-Writer:** Single-writer SQLite gateway — eliminates race conditions across all databases
 - **Hub-Guardian:** Self-healing watchdog that monitors and restores critical system services
 - **Link-Cortex-Scanner:** Stealth-scans all directories for URL assets, builds searchable knowledge graph
